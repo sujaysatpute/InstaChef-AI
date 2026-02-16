@@ -115,16 +115,4 @@ Multi-language support
 
 Cloud database integration
 
-🤝 Contribution
 
-Contributions are welcome!
-Feel free to fork this repository and submit pull requests.
-
-📜 License
-
-This project is open-source and available under the MIT License.
-
-👨‍💻 Author
-
-Developed by Kira
-Passionate about AI-powered applications and smart user experiences.
