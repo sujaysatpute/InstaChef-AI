@@ -1,0 +1,7 @@
+{
+  "name": "InstaChef AI",
+  "description": "Transform your leftover ingredients into gourmet meals instantly with AI-generated recipes, visual previews, and voice guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
